@@ -51,10 +51,7 @@ Need help getting compliant? **[Book a free 15-min diagnostic →](https://cal.c
 
 Need custom development, SLA guarantees, or white-label deployment?
 
-- **Pro:** $99/mo — Full MCP suite + EU AI Act tracking
-- **Enterprise:** $499/mo — Custom dev + SLA + Dedicated support
-
-[View Pricing →](https://councilof.ai/pricing) | [Contact Sales →](mailto:sales@csoai.org)
+[Contact Sales →](mailto:sales@csoai.org)
 
 ## 🤝 Part of the MEOK Ecosystem
 
